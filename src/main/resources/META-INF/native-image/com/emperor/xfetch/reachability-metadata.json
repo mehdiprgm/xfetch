@@ -1,0 +1,12 @@
+
+{
+  "reflection": [
+    {
+      "type": {
+        "proxy": [
+          "com.sun.jna.platform.linux.Udev"
+        ]
+      }
+    }
+  ]
+}
