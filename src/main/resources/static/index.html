@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="styles/home.css"/>
+    <title>xfetch</title>
+</head>
+<body>
+<div class="top-section">
+    <h1 id="title">xfetch</h1>
+    <p>Access your system information easily</p>
+
+    <div class="theme-toggle">
+        <button
+                class="theme-toggle__btn theme-toggle__btn--active"
+                data-theme="light"
+        >
+            <img
+                    id="icon-sun"
+                    class="theme-toggle__icon"
+                    src="images/icons/light/ic_sun.svg"
+                    alt="sun"
+            />
+        </button>
+
+        <button class="theme-toggle__btn" data-theme="dark">
+            <img
+                    id="icon-moon"
+                    class="theme-toggle__icon"
+                    src="images/icons/light/ic_moon.svg"
+                    alt="moon"
+            />
+        </button>
+    </div>
+</div>
+
+<main>
+    <section>
+        <div id="system-information"></div>
+    </section>
+
+    <section>
+        <div class="cards-grid">
+            <div id="cpu-information"></div>
+
+            <div id="gpu-information"></div>
+
+            <div id="network-information"></div>
+
+            <div id="memory-information"></div>
+
+            <div id="motherboard-information"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Created by zenDEv2</p>
+        <p>December 2026</p>
+    </footer>
+</main>
+
+<script src="scripts/system-info.js"></script>
+<script src="scripts/theme.js"></script>
+</body>
+</html>
